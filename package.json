@@ -3,6 +3,6 @@
     "serverless-offline": "^10.3.0"
   },
   "dependencies": {
-    "axios": "^0.27.2"
+    "axios": "^1.21.1"
   }
 }
